@@ -3,23 +3,35 @@
 import { useState } from 'react'
 import Link from 'next/link'
 import AnimateIn from '../components/ui/AnimateIn'
-import Pricing from '../components/Pricing'
 import PricingTools from '../components/PricingTools'
-import SEOHead from '../components/SEOHead'
+import WaitlistForm from '../components/WaitlistForm'
 
-// ── FAQ ──────────────────────────────────────────────────────────────────────
+// Storefront + waitlist (2026-11). The full course is not on sale yet — Paddle
+// checkout is removed from the UI (the webhook/entitlement plumbing is kept
+// dormant for relaunch). This page showcases what's coming and collects a
+// waitlist. Course access is unchanged: free lessons stay open, paid lessons
+// stay gated, existing buyers keep access.
+
+const INCLUDED = [
+  '14-lesson Extended Essay curriculum',
+  'The essay editor, with autosave',
+  'The EE Dump research tool + MLA citation generator',
+  'All templates and SOPs, downloadable',
+  'The real 32/34 essay, marked line by line',
+]
+
 const FAQ_ITEMS = [
   {
-    q: 'Can I try before buying?',
-    a: 'Yes — your first lessons are free to read, no account needed. Start at lesson 1 and access them immediately.',
+    q: 'Can I start now, before it opens?',
+    a: 'Yes — the first lessons are free to read, no account needed. Start at lesson 1 and go through them immediately.',
   },
   {
-    q: "What if it doesn't help me?",
-    a: 'You have 30 days to request a full refund. Go through the lessons — if the system genuinely doesn\'t help you, email us and we\'ll sort it same day, no forms.',
+    q: 'What does joining the waitlist do?',
+    a: 'You will be the first to hear when the full course opens, and waitlist members get early access before it is offered publicly.',
   },
   {
-    q: 'Is this a subscription?',
-    a: 'No — it\'s a one-time payment with lifetime access. Pay once, keep it.',
+    q: 'When does it open?',
+    a: 'It is in final preparation. Join the waitlist and we will email you a firm date as soon as it is set.',
   },
   {
     q: 'Is this up to date with the current IB syllabus?',
@@ -44,50 +56,60 @@ function FAQItem({ q, a }) {
 export default function PricingPage() {
   return (
     <div className="min-h-screen bg-cream">
-      <SEOHead
-        title="IB Extended Essay — Pricing"
-        description="One price, the whole system. $89 one-time — lifetime access. Built from a real 32/34 Extended Essay. 30-day money-back guarantee."
-        canonical="/pricing"
-      />
 
-      {/* ── Hero ── */}
-      <div className="max-w-3xl mx-auto px-6 pt-16 pb-4 text-center">
+      {/* ── Hero: the product, opening soon ── */}
+      <div className="max-w-3xl mx-auto px-6 pt-16 pb-8 text-center">
         <AnimateIn>
+          <span className="inline-flex items-center bg-parchment text-navy text-xs font-bold px-3 py-1 rounded-full mb-5 tracking-wide uppercase">
+            Opening soon
+          </span>
           <h1 className="font-serif text-4xl lg:text-5xl font-bold text-navy mb-4">
-            One price. The whole system.
+            The full Extended Essay course
           </h1>
-          <p className="text-lg text-ink-soft max-w-xl mx-auto">
-            Everything from research question to final draft, built from a real 32/34 essay.
-            The first lessons are free — no account needed to read them.
+          <p className="text-lg text-ink-soft max-w-xl mx-auto mb-8">
+            The complete system — research question to final draft, built from a real 32/34 essay.
+            Join the waitlist to be the first in when it opens.
           </p>
-        </AnimateIn>
-      </div>
-
-      {/* ── Grade Promise (only conversion element above the fold) ── */}
-      <div className="max-w-2xl mx-auto px-6 pt-4 pb-2">
-        <AnimateIn>
-          <div className="rounded-xl border border-emerald-200 bg-emerald-50 px-5 py-4 flex items-start gap-3">
-            <svg className="w-5 h-5 text-emerald-600 flex-shrink-0 mt-0.5" viewBox="0 0 20 20" fill="currentColor">
-              <path fillRule="evenodd" d="M2.166 4.999A11.954 11.954 0 0010 1.944 11.954 11.954 0 0017.834 5c.11.65.166 1.32.166 2.001 0 5.225-3.34 9.67-8 11.317C5.34 16.67 2 12.225 2 7c0-.682.057-1.35.166-2.001zm11.541 3.708a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clipRule="evenodd" />
-            </svg>
-            <div>
-              <p className="text-sm font-bold text-emerald-800 mb-0.5">30-Day Money-Back Guarantee</p>
-              <p className="text-sm text-emerald-700 leading-relaxed">
-                Go through the modules. If you don't find the system genuinely useful, email us within 30 days — full refund, no forms, no questions.
-              </p>
-            </div>
+          <div className="max-w-md mx-auto">
+            <WaitlistForm source="storefront-hero" />
           </div>
         </AnimateIn>
       </div>
 
-      {/* ── What you get access to (product tour, above the price card) ── */}
+      {/* ── What's inside (product tour) ── */}
       <PricingTools />
 
-      {/* ── Price card ── */}
-      <Pricing />
+      {/* ── What the course includes ── */}
+      <div className="max-w-2xl mx-auto px-6 pt-8 pb-4">
+        <AnimateIn>
+          <div className="rounded-2xl border border-navy/10 bg-white px-6 py-7">
+            <h2 className="font-serif text-2xl font-bold text-navy mb-5">What the full course includes</h2>
+            <ul className="space-y-3">
+              {INCLUDED.map((item) => (
+                <li key={item} className="flex items-start gap-2.5 text-sm text-navy/90">
+                  <svg className="w-4 h-4 flex-shrink-0 mt-0.5" viewBox="0 0 16 16" fill="none">
+                    <circle cx="8" cy="8" r="8" fill="#2E3250" fillOpacity="0.08" />
+                    <path d="M5 8l2 2 4-4" stroke="#2E3250" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                  {item}
+                </li>
+              ))}
+            </ul>
+            <div className="mt-6 pt-6 border-t border-navy/8">
+              <WaitlistForm source="storefront-card" />
+            </div>
+          </div>
+          <p className="text-center text-sm text-ink-soft mt-6">
+            Prefer to start now?{' '}
+            <Link href="/course/module-1" className="text-navy font-medium underline underline-offset-2">
+              The first lessons are free →
+            </Link>
+          </p>
+        </AnimateIn>
+      </div>
 
       {/* ── FAQ ── */}
-      <div className="max-w-2xl mx-auto px-6 pb-20">
+      <div className="max-w-2xl mx-auto px-6 pb-20 pt-8">
         <AnimateIn>
           <h2 className="font-serif text-2xl font-bold text-navy mb-6">Common questions</h2>
           <div className="rounded-2xl border border-navy/10 bg-white/60 px-6">
@@ -95,12 +117,6 @@ export default function PricingPage() {
               <FAQItem key={i} q={item.q} a={item.a} />
             ))}
           </div>
-          <p className="text-center text-sm text-ink-soft mt-6">
-            Still unsure?{' '}
-            <Link href="/course/module-1" className="text-navy font-medium underline underline-offset-2">
-              Start with the included modules first →
-            </Link>
-          </p>
         </AnimateIn>
       </div>
     </div>

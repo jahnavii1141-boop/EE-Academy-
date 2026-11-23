@@ -1,25 +1,25 @@
 import Link from 'next/link'
 
-// No anchor price, no countdown, no "normally $X". One honest line. The primary
-// action here points BACKWARDS into the free lessons — nobody should hit this
-// section as their first stop.
+// The full course isn't on sale yet — storefront + waitlist model. This section
+// points to the storefront to join the waitlist, and backwards into the free
+// lessons. No price shown.
 export default function LandingPrice() {
   return (
     <section className="bg-parchment/30 px-6 py-20">
       <div className="max-w-2xl mx-auto">
-        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-navy mb-8">Price</h2>
+        <h2 className="font-serif text-2xl sm:text-3xl font-bold text-navy mb-8">The full course</h2>
 
-        <div className="rounded-2xl border border-navy/10 bg-white px-6 py-5 flex items-baseline justify-between">
+        <div className="rounded-2xl border border-navy/10 bg-white px-6 py-5 flex items-center justify-between gap-4">
           <div>
-            <p className="font-semibold text-navy">The full course</p>
-            <p className="text-sm text-ink-soft mt-0.5">The complete 14-lesson system, plus the tools and templates.</p>
+            <p className="font-semibold text-navy">The complete 14-lesson system</p>
+            <p className="text-sm text-ink-soft mt-0.5">The lessons, tools, templates, and the real 32/34 essay.</p>
           </div>
-          <p className="font-serif text-2xl font-bold text-navy">$89</p>
+          <span className="text-[11px] font-bold uppercase tracking-wide text-navy/50 whitespace-nowrap">Opening soon</span>
         </div>
 
         <p className="text-sm text-ink-soft mt-4">
-          One-time payment · lifetime access, including the 2027 guide updates.{' '}
-          <Link href="/pricing" className="underline underline-offset-2 hover:text-navy">See what's included →</Link>
+          Join the waitlist to be the first in when it opens.{' '}
+          <Link href="/pricing" className="underline underline-offset-2 hover:text-navy">Join the waitlist →</Link>
         </p>
 
         <Link

@@ -1,43 +1,19 @@
 import PricingPage from '../../src/page-components/PricingPage'
 import CaptureOnMount from '../../src/components/analytics/CaptureOnMount'
 
+// Storefront + waitlist (2026-11). The course isn't on sale yet — no Offer/price
+// schema (removed to avoid advertising a price/availability that no longer
+// exists). Paddle checkout + webhook stay in the codebase but dormant.
 export const metadata = {
-  title: 'IB Extended Essay — Pricing',
-  description: 'The full IB Extended Essay system — 14 lessons, planner, essay editor, and templates. $89 one-time, lifetime access.',
+  title: 'The full Extended Essay course — opening soon',
+  description: 'The complete IB Extended Essay system — 14 lessons, essay editor, research tools, and templates, built from a real 32/34 essay. Join the waitlist for early access.',
   alternates: { canonical: 'https://theextendedessay.com/pricing' },
-}
-
-const BASE = 'https://theextendedessay.com'
-
-const PRODUCT_JSON_LD = {
-  '@context': 'https://schema.org',
-  '@type': 'Product',
-  name: 'The Extended Essay Academy',
-  description: 'The complete IB Extended Essay self-study system — 14 lessons, planner, essay editor, research workspace, and templates. Built by a 32/34 student.',
-  url: `${BASE}/pricing`,
-  image: `${BASE}/feather-hero.png`,
-  brand: {
-    '@type': 'Organization',
-    name: 'The Extended Essay Academy',
-    url: BASE,
-  },
-  offers: {
-    '@type': 'Offer',
-    name: 'The full course',
-    description: 'The complete 14-lesson EE system — curriculum, planner, essay editor, research workspace, citation generator, templates & SOPs, and the full 32/34 essay breakdown. One-time payment, lifetime access.',
-    price: '89',
-    priceCurrency: 'USD',
-    availability: 'https://schema.org/InStock',
-    url: `${BASE}/pricing`,
-    priceValidUntil: '2026-12-31',
-  },
 }
 
 export default function Pricing() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(PRODUCT_JSON_LD) }} />
-      <CaptureOnMount event="pricing_view" />
+      <CaptureOnMount event="storefront_view" />
       <PricingPage />
     </>
   )

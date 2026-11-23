@@ -13,8 +13,8 @@ const FAQS = [
     a: 'Follow your supervisor on anything specific to your essay — they know your school and your examiners. This course is the reasoning most supervisors do not have time to spell out across twenty students, so you can have that conversation from a stronger position. Where they differ, they win.',
   },
   {
-    q: 'Refunds?',
-    a: '30-day money-back guarantee. If the course is not what you needed, email us within 30 days for a full refund.',
+    q: 'When does the full course open?',
+    a: "It's opening soon. Join the waitlist and we'll email you a firm date — waitlist members get early access before it's offered publicly.",
   },
 ]
 

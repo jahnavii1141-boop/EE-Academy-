@@ -27,7 +27,7 @@ export default function SampleEEPage() {
           Business Management HL · &ldquo;ZARA: The Importance of Product Portfolio and Marketing Influence&rdquo;
         </p>
         <p className="text-sm text-ink-soft mb-8">
-          Read the opening pages free. The full {TOTAL_PAGES}-page essay — title page, introduction, analysis, conclusion, and bibliography — is included with a paid plan.
+          Read the opening pages free. The full {TOTAL_PAGES}-page essay — title page, introduction, analysis, conclusion, and bibliography — is part of the full course, opening soon.
         </p>
 
         {/* Free preview */}
@@ -76,16 +76,16 @@ export default function SampleEEPage() {
                 Read the full {TOTAL_PAGES}-page essay
               </h2>
               <p className="text-sm text-ink-soft leading-relaxed mb-5">
-                You&rsquo;ve read pages 1–{PREVIEW_PAGES.length}. The remaining {TOTAL_PAGES - PREVIEW_PAGES.length} pages — full introduction, analysis, conclusion, and bibliography — are included with a paid plan.
+                You&rsquo;ve read pages 1–{PREVIEW_PAGES.length}. The remaining {TOTAL_PAGES - PREVIEW_PAGES.length} pages — full introduction, analysis, conclusion, and bibliography — are part of the full course, opening soon.
               </p>
               <Link
                 href="/pricing"
                 className="inline-flex items-center gap-2 bg-navy text-cream text-sm font-semibold px-6 py-2.5 rounded-xl hover:bg-navy/90 transition-colors no-underline"
               >
                 <FileText className="w-4 h-4" />
-                Unlock the full essay
+                Join the waitlist
               </Link>
-              <p className="text-xs text-navy/30 mt-4">30-day money-back guarantee</p>
+              <p className="text-xs text-navy/30 mt-4">The first lessons are free to read.</p>
             </div>
           </div>
         )}

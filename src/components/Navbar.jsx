@@ -68,7 +68,7 @@ export default function Navbar() {
               pathname === '/pricing' ? 'text-navy' : 'text-ink-soft hover:text-navy'
             }`}
           >
-            Pricing
+            Store
           </Link>
         </nav>
 
@@ -119,7 +119,7 @@ export default function Navbar() {
             Blog
           </Link>
           <Link href="/pricing" onClick={() => setMenuOpen(false)} className="text-sm font-medium text-ink-soft hover:text-navy">
-            Pricing
+            Store
           </Link>
           {isSignedIn ? (
             <>

@@ -95,8 +95,8 @@ const CONTENT = [
   { type: 'embed', src: `/tools/study-calendar.html`, title: `EE calendar`, height: 680 },
 
   // Closing CTAs — plain-text links (no buttons, no boxes).
-  { type: 'cta-box', text: `Access the #1 space for all your EE concerns —`, href: `/pricing`, buttonText: `$89` },
-  { type: 'paragraph', text: `Early-bird pricing: 50 spots each month at $89. Once this month's are gone, the price goes up until the next round — so grab your spot while it's open.` },
+  { type: 'cta-box', text: `The #1 space for everything about your EE is opening soon —`, href: `/pricing`, buttonText: `join the waitlist` },
+  { type: 'paragraph', text: `Join the waitlist and you'll be the first in when the full course opens — before it's offered publicly.` },
   { type: 'cta-box', text: `Not ready yet? Sign in, set up your dashboard, and use the free tools and lessons —`, href: `/dashboard/home`, buttonText: `start free` },
 
   // Little clickable lesson cards — one per course lesson.

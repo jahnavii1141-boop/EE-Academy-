@@ -48,10 +48,10 @@ function LimitedTool({ toolKey, children }) {
         </div>
         <p className="text-sm font-bold text-navy mb-1">You&apos;ve used your {FREE_TRIES} free tries</p>
         <p className="text-xs text-ink-soft mb-5 max-w-xs mx-auto leading-relaxed">
-          Unlock this tool (and the rest of the toolkit) with any paid plan.
+          This tool, and the rest of the toolkit, come with the full course — opening soon.
         </p>
         <Link href="/pricing" className="inline-block bg-navy text-cream text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-navy/90 transition-colors no-underline">
-          View plans →
+          Join the waitlist →
         </Link>
       </div>
     )

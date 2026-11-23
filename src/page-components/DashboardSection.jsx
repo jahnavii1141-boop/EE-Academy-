@@ -102,16 +102,16 @@ function StepCard({ module, stepNumber, isLocked, isVisited, displayTitle }) {
   )
 }
 
-function SectionPaywall({ accessLevel }) {
+function SectionPaywall() {
   return (
     <div className="rounded-2xl border border-navy/10 bg-navy/4 p-6 text-center">
       <div className="text-2xl mb-3">🔒</div>
-      <h4 className="font-serif text-base font-bold text-navy mb-2">{accessLevel === 'premium' ? 'Premium Only' : 'Full Access Required'}</h4>
+      <h4 className="font-serif text-base font-bold text-navy mb-2">Opening soon</h4>
       <p className="text-sm text-navy/55 mb-4 max-w-xs mx-auto">
-        {accessLevel === 'premium' ? 'Upgrade to Premium to unlock the Bonus Vault.' : 'Get Full Access to unlock all modules in this section.'}
+        This is part of the full course, opening soon — join the waitlist for early access.
       </p>
       <Link href="/pricing" className="inline-flex items-center gap-2 bg-navy text-cream font-semibold text-sm px-5 py-2.5 rounded-xl hover:bg-navy/85 transition-colors">
-        View Plans <ChevronRight className="w-4 h-4" />
+        Join the waitlist <ChevronRight className="w-4 h-4" />
       </Link>
     </div>
   )

@@ -94,7 +94,7 @@ export const DASHBOARD_SECTIONS = [
     id: 'section-6',
     title: 'Bonus Vault',
     tagline: 'Tools, templates, and systems for execution.',
-    badge: 'Premium Only',
+    badge: 'Opening soon',
     badgeStyle: 'bg-purple-100 text-purple-700',
     accessLevel: 'premium',
     icon: 'Star',

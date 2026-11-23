@@ -80,12 +80,12 @@ export default function DashboardModules() {
                   <div className="mb-3 flex items-center justify-between gap-4 px-4 py-3 rounded-xl"
                     style={{ background: '#2E3250' }}>
                     <p className="text-xs font-semibold" style={{ color: '#F4F3E8' }}>
-                      Unlock everything below — one-time payment, lifetime access.
+                      The full course is opening soon — join the waitlist for early access.
                     </p>
                     <Link href="/pricing"
                       className="text-xs font-semibold px-4 py-2 rounded-lg flex-shrink-0"
                       style={{ background: '#F4F3E8', color: '#2E3250', textDecoration: 'none' }}>
-                      Unlock everything →
+                      Join the waitlist →
                     </Link>
                   </div>
                 )}
@@ -164,13 +164,13 @@ export default function DashboardModules() {
           <div className="mt-10 flex items-center justify-between gap-6 px-6 py-5 rounded-xl"
             style={{ background: '#fff', border: '1px solid #e8e8e8' }}>
             <div>
-              <p className="text-sm font-medium mb-0.5" style={{ color: '#2E3250' }}>Unlock all 14 guides</p>
-              <p className="text-xs" style={{ color: '#aaa' }}>Lifetime access. 30-day guarantee.</p>
+              <p className="text-sm font-medium mb-0.5" style={{ color: '#2E3250' }}>All 14 guides</p>
+              <p className="text-xs" style={{ color: '#aaa' }}>The full course is opening soon.</p>
             </div>
             <Link href="/pricing"
               className="text-xs font-semibold px-4 py-2 rounded-lg flex-shrink-0 transition-all"
               style={{ background: '#2E3250', color: '#fff' }}>
-              View plans →
+              Join the waitlist →
             </Link>
           </div>
         )}

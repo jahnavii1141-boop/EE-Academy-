@@ -67,15 +67,8 @@ const COURSE_JSON_LD = {
     { '@type': 'CourseUnit', position: 12, name: 'Guide 13 — Open the 32/34 Essay',          url: `${BASE}/course/module-13` },
     { '@type': 'CourseUnit', position: 13, name: 'Guide 14 — The Armoury',                                       url: `${BASE}/course/module-14` },
   ],
-  offers: {
-    '@type': 'Offer',
-    name: 'The full course',
-    price: '89',
-    priceCurrency: 'USD',
-    availability: 'https://schema.org/InStock',
-    url: `${BASE}/pricing`,
-    category: 'online course',
-  },
+  // No Offer block while the course is waitlist-only — don't advertise a price
+  // or in-stock availability that no longer exists.
 }
 
 // ── FAQ schema — matches the visible landing FAQ ──────────────────────────────
@@ -86,7 +79,7 @@ const FAQ_JSON_LD = {
     { '@type': 'Question', name: "I'm in DP1 or DP2 — is it too early or too late?", acceptedAnswer: { '@type': 'Answer', text: "Neither. DP1 is the ideal time — you pick a question you can actually finish. In DP2 the later lessons (structure, turning description into analysis, the first and last 300 words, the reflections) are built for exactly the crunch you're in. Start wherever you are; the lessons run in order but open in any order." } },
     { '@type': 'Question', name: 'Does it cover my subject?', acceptedAnswer: { '@type': 'Answer', text: 'The worked example is a Business Management essay — the real 32/34 essay you can open in the free lessons. The system itself is subject-agnostic: the criteria, the structure, and the move from description to analysis are the same in a science, a humanity, or a language. Lesson 03 is about choosing and framing for your specific subject.' } },
     { '@type': 'Question', name: 'What if my supervisor tells me something different?', acceptedAnswer: { '@type': 'Answer', text: 'Follow your supervisor on anything specific to your essay — they know your school and your examiners. This course is the reasoning most supervisors do not have time to spell out across twenty students, so you can have that conversation from a stronger position. Where they differ, they win.' } },
-    { '@type': 'Question', name: 'Do you offer refunds?', acceptedAnswer: { '@type': 'Answer', text: '30-day money-back guarantee. If the course is not what you needed, email us within 30 days for a full refund.' } },
+    { '@type': 'Question', name: 'When does the full course open?', acceptedAnswer: { '@type': 'Answer', text: "It's opening soon. Join the waitlist and we'll email you a firm date — waitlist members get early access before it's offered publicly." } },
   ],
 }
 

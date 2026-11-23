@@ -6,8 +6,6 @@ import { COURSE_CATALOG } from '../data/courseCatalog'
 import { useModuleProgress } from '../hooks/useModuleProgress'
 import ContentRenderer from '../components/blocks/ContentRenderer'
 import PostModuleGate from '../components/PostModuleGate'
-import CheckoutButton from '../components/CheckoutButton'
-import { PRICING } from '../config/paddle'
 import posthog from 'posthog-js'
 
 // ─── Sidebar ───────────────────────────────────────────────────────────────────
@@ -179,18 +177,18 @@ function PaywallBanner({ isPremiumOnly, isSignedIn, moduleId }) {
               Sign in
             </Link>
           )}
-          <CheckoutButton
-            source="lesson_paywall"
-            className="text-sm font-semibold px-6 py-2.5 rounded-xl transition-all hover:opacity-90 disabled:opacity-60"
+          <Link
+            href="/pricing"
+            className="text-sm font-semibold px-6 py-2.5 rounded-xl transition-all hover:opacity-90"
             style={{ background: '#2E3250', color: '#fff' }}
           >
-            Get the full course — ${PRICING.course.price} →
-          </CheckoutButton>
+            Join the waitlist →
+          </Link>
         </div>
         <p className="text-xs mt-6" style={{ color: '#aaa' }}>
           <Link href="/pricing" className="underline underline-offset-2 hover:text-[#555]">See what&rsquo;s included</Link>
           <span className="mx-1.5">·</span>
-          30-day money-back guarantee · Lifetime access
+          opening soon · the first lessons are free
         </p>
       </div>
     </div>

@@ -1,13 +1,11 @@
 'use client'
 
 import Link from 'next/link'
-import CheckoutButton from './CheckoutButton'
-import { PRICING } from '../config/paddle'
 
-// Locked-state overlay for a paid tool/feature. Single tier now, so the moment
-// a user hits this they get a clear, direct "buy" (opens Paddle checkout) — not
-// a detour to the pricing page. `requiredTier` is accepted but ignored (kept so
-// existing callers don't break).
+// Locked-state overlay for a paid tool/feature. The full course isn't on sale
+// yet (storefront + waitlist model), so the action is "join the waitlist" rather
+// than a checkout. `requiredTier` is accepted but ignored (kept so existing
+// callers don't break).
 export default function UpgradeGate({ requiredTier, toolName = 'This feature' }) {
   return (
     <div className="h-full flex items-center justify-center p-8">
@@ -21,18 +19,18 @@ export default function UpgradeGate({ requiredTier, toolName = 'This feature' })
         <h2 className="font-serif text-xl font-bold text-navy mb-2">Part of the full course</h2>
         <p className="text-sm text-ink-soft leading-relaxed mb-6">
           {toolName} comes with the full course — all 14 lessons, the writing tools, and the real
-          32/34 essay marked line by line.
+          32/34 essay marked line by line. It&rsquo;s opening soon.
         </p>
-        <CheckoutButton
-          source="upgrade_gate"
-          className="inline-block bg-navy text-cream text-sm font-semibold px-6 py-2.5 rounded-xl hover:bg-navy/90 transition-colors disabled:opacity-60"
+        <Link
+          href="/pricing"
+          className="inline-block bg-navy text-cream text-sm font-semibold px-6 py-2.5 rounded-xl hover:bg-navy/90 transition-colors"
         >
-          Get the full course — ${PRICING.course.price} →
-        </CheckoutButton>
+          Join the waitlist →
+        </Link>
         <p className="text-xs text-navy/40 mt-4">
           <Link href="/pricing" className="underline underline-offset-2 hover:text-navy">See what&rsquo;s included</Link>
           <span className="mx-1.5">·</span>
-          30-day money-back guarantee
+          the first lessons are free
         </p>
       </div>
     </div>

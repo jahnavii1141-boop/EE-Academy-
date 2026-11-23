@@ -170,10 +170,10 @@ export default function DashboardTemplates() {
                 <h2 className="font-serif text-lg font-bold text-navy">Fillable SOPs</h2>
               </div>
               <p className="text-sm text-ink-soft leading-relaxed mb-4">
-                RPPF reflections, essay outline, and argument map — fillable templates auto-saved to your browser. Included with Standard &amp; Premium.
+                RPPF reflections, essay outline, and argument map — fillable templates auto-saved to your browser. Part of the full course, opening soon.
               </p>
               <Link href="/pricing" className="inline-block bg-navy text-cream text-sm font-semibold px-5 py-2.5 rounded-xl hover:bg-navy/90 transition-colors no-underline">
-                View plans →
+                Join the waitlist →
               </Link>
             </div>
           ) : (
