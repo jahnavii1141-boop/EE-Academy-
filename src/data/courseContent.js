@@ -79,13 +79,8 @@ export const COURSE_MODULES = [
         text: "Let's look at how we can do that using everything the IB has given us. I'm gonna give you something so useful that's gonna completely switch up your approach.",
       },
       {
-        type: 'image',
-        src: '/course/p2_0.png',
-        alt: "the IB's EE objectives (the clues from the IB)",
-      },
-      {
         type: 'paragraph',
-        text: "They constantly give us clues that we can accumulate as our 20 percent: a formal piece of academic writing and how the EE is intended to promote academic research and writing skills.",
+        text: "The IB tells us plenty about what it expects, and we can accumulate those clues as our 20 percent: in essence, the EE is a formal academic research exercise meant to develop your own research and writing skills.",
       },
       {
         type: 'paragraph',
@@ -101,19 +96,19 @@ export const COURSE_MODULES = [
       },
       {
         type: 'paragraph',
-        text: "Okay, now analysing the circled portion:",
+        text: "Okay, now taking what the IB expects in turn:",
       },
       {
         type: 'subheading',
-        text: "Experience the excitement of intellectual exploration",
+        text: "Show genuine intellectual exploration",
       },
       {
         type: 'paragraph',
-        text: "The EE does give you an amazing opportunity to explore anything you love. However, even in the rare case you don't love anything and just wanna be done with the EE, then you need to be able to show intellectual exploration in your EE. This goes for whether you write about something you like or don't like. It doesn't matter until I — and more importantly the examiner — can see it in your EE. We'll go into how to show intellectual exploration later on in the following modules, but for now let's continue analysing this piece of gold given to us by the IB.",
+        text: "The EE does give you an amazing opportunity to explore anything you love. However, even in the rare case you don't love anything and just wanna be done with the EE, then you need to be able to show intellectual exploration in your EE. This goes for whether you write about something you like or don't like. It doesn't matter until I — and more importantly the examiner — can see it in your EE. We'll go into how to show intellectual exploration later on in the following modules, but for now let's keep working through what the IB expects.",
       },
       {
         type: 'subheading',
-        text: "Engage in student-led academic research on a topic of personal interest",
+        text: "Lead your own research on a topic you care about",
       },
       {
         type: 'paragraph',
@@ -131,17 +126,12 @@ export const COURSE_MODULES = [
         text: "This means incorporating hobbies and activities you pursue on a daily basis into your area of exploration. This doesn't mean you need to be a piano or sports prodigy, but rather if you're into video games or ballet or some kind of sport, the beautiful thing about your EE is that you can literally centre your EE around that one single thing you're passionate about. This could even be eating snacks if you're into that, or flowers. I'll go into how you can use small things you're passionate about in your EE and frame the most creative research question.",
       },
       {
-        type: 'image',
-        src: '/course/p4_0.png',
-        alt: "the IB's EE research instructions",
-      },
-      {
         type: 'paragraph',
-        text: "IB gives us exactly what we need to do and what they expect from us to get an A. I'm going to break down every single aspect they've touched upon in detail in the further modules and how we can use this to optimally come out with the best EE possible. While these instructions give us a direction to follow, I'm going to start by detailing each and every point of the research process.",
+        text: "The IB is explicit about what the research process should look like and what it expects from you to get an A. I'm going to break down every aspect of it in detail in the further modules and how we can use it to come out with the best EE possible. For now, I'm going to start by detailing each point of the research process.",
       },
       {
         type: 'subheading',
-        text: "Choose a broad topic then refine and focus it",
+        text: "Start broad, then refine and focus your topic",
       },
       {
         type: 'paragraph',

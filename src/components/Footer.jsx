@@ -82,6 +82,14 @@ export default function Footer() {
             <Link href="/refund" className="hover:text-cream transition-colors">Refund Policy</Link>
           </div>
         </div>
+        <div className="max-w-7xl mx-auto px-6 pb-6">
+          <p className="text-[11px] text-steel/45 leading-relaxed">
+            This service has been developed independently from and is not endorsed by the International
+            Baccalaureate Organization. International Baccalaureate, Baccalauréat International,
+            Bachillerato Internacional and IB are registered trademarks owned by the International
+            Baccalaureate Organization.
+          </p>
+        </div>
       </div>
     </footer>
   )
